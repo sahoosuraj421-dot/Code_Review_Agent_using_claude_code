@@ -63,7 +63,7 @@ autonomous-coding-agent/
 
 ### Preview
 
-![App Screenshot](./screenshots/readme-ui.png)
+![Autonomous Coding Agent UI](screenshots/readme-ui.png)
 
 ### 1. Clone the repo
 
